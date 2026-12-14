@@ -11,7 +11,7 @@ orgJson = "20260814"
 testRunner = "1.7.0"
 testExtJunit = "1.3.0"
 
-ktlintPlugin = "14.2.0"
+ktlintPlugin = "15.0.1"
 ktlint = "1.8.0"
 
 [libraries]
